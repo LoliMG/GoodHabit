@@ -88,17 +88,6 @@ Designed for desktop and mobile, with a dedicated mobile day selector.
 
 ---
 
-## 🚀 Run it locally
-
-```bash
-npm run install-all   # installs server and client dependencies
-npm run dev           # starts the API and the React app together
-```
-
-You'll need a PostgreSQL database and a `.env` file in `server/` with `DATABASE_URL` (or `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`), `JWT_SECRET`, `FRONTEND_URL`, `SUPABASE_URL`, `SUPABASE_KEY`, `EMAIL_USER` and `EMAIL_PASS`. The client uses `VITE_API_URL` and `VITE_SERVER_URL`.
-
----
-
 ## 📁 Project structure
 
 ```text
