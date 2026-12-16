@@ -11,13 +11,13 @@
 
 <br/><br/>
 
-<a href="https://good-habit.vercel.app"><img src="https://loli-mariscal.vercel.app/assets/GoodHabit/gh1.webp" width="100%" alt="GoodHabit dashboard with the monthly calendar" /></a>
+<a href="https://good-habit.vercel.app"><img src="https://www.loli-mariscal.com/assets/GoodHabit/gh1.webp" width="100%" alt="GoodHabit dashboard with the monthly calendar" /></a>
 
 <table>
 <tr>
-<td width="33%"><img src="https://loli-mariscal.vercel.app/assets/GoodHabit/gh2.webp" alt="Habits page" /></td>
-<td width="33%"><img src="https://loli-mariscal.vercel.app/assets/GoodHabit/gh3.webp" alt="Daily reflections" /></td>
-<td width="33%"><img src="https://loli-mariscal.vercel.app/assets/GoodHabit/gh4.webp" alt="Community" /></td>
+<td width="33%"><img src="https://www.loli-mariscal.com/assets/GoodHabit/gh2.webp" alt="Habits page" /></td>
+<td width="33%"><img src="https://www.loli-mariscal.com/assets/GoodHabit/gh3.webp" alt="Daily reflections" /></td>
+<td width="33%"><img src="https://www.loli-mariscal.com/assets/GoodHabit/gh4.webp" alt="Community" /></td>
 </tr>
 </table>
 
@@ -121,7 +121,7 @@ The code in this repository is shown for portfolio purposes only. It may not be 
 
 Made by **Loli Mariscal**
 <br/>
-[Portfolio](https://loli-mariscal.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/loli-mariscal-gonzalez-466416330) · [GitHub](https://github.com/LoliMG)
+[Portfolio](https://www.loli-mariscal.com/) · [LinkedIn](https://www.linkedin.com/in/loli-mariscal-gonzalez-466416330) · [GitHub](https://github.com/LoliMG)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:134e4a,100:0e1322&height=100&section=footer" width="100%" alt="" />
 
